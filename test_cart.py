@@ -18,7 +18,10 @@ def test_remove_item():
     assert remove_item({"pen": 2, "book": 1}, "pen") == {"book": 1}
     assert remove_item({"book": 1}, "pen") == {"book": 1}
     
-
+def test_format_receipt():
+    assert format_receipt({"pen": 2}, {"pen": 1.5}) == "pen x 2 = 3.0\nTotal: 3.0"
+    
+    
 if __name__ == "__main__":
     # every test_* function in this file runs here
     for name, fn in list(globals().items()):
