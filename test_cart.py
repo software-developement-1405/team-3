@@ -20,7 +20,10 @@ def test_remove_item():
     
 def test_format_receipt():
     assert format_receipt({"pen": 2}, {"pen": 1.5}) == "pen x 2 = 3.0\nTotal: 3.0"
-    
+
+def test_shipping_cost():
+    assert shipping_cost(49.99) == 4.99
+    assert shipping_cost(50) == 0   
     
 if __name__ == "__main__":
     # every test_* function in this file runs here
