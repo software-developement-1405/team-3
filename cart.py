@@ -30,3 +30,5 @@ def format_receipt(cart, prices):
              for name, qty in cart.items()]
     lines.append("Total: %s" % total_price(cart, prices))
     return "\n".join(lines)
+def shipping_cost(total):
+    return 0 if total >= 50 else 4.99
