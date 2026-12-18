@@ -23,7 +23,11 @@ def test_format_receipt():
 
 def test_shipping_cost():
     assert shipping_cost(49.99) == 4.99
-    assert shipping_cost(50) == 0   
+    assert shipping_cost(50) == 0 
+
+def test_price_with_vat():
+    assert price_with_vat(100) == 120.0
+    assert price_with_vat(50, 0.1) == 55.0 
     
 def test_clear_cart():
     c = clear_cart({"pen": 1})
