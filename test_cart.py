@@ -34,6 +34,13 @@ def test_clear_cart():
     assert c == {} and is_empty(c)
     
 
+def test_apply_coupon_code():
+    assert apply_coupon_code(200, "OFF10") == 180.0
+    assert apply_coupon_code(200, "OFF20") == 160.0
+    assert apply_coupon_code(200, "XYZ") == 200
+    
+
+
 def test_is_empty():
     assert is_empty({}) is True
     assert is_empty({"pen": 1}) is False
