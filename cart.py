@@ -34,6 +34,9 @@ def format_receipt(cart, prices):
 def shipping_cost(total):
     return 0 if total >= 50 else 4.99
 
+def price_with_vat(total, rate=0.2):
+    return round(total * (1 + rate), 2)
+
 def clear_cart(cart):
     cart.clear()
     return cart
@@ -41,6 +44,9 @@ def clear_cart(cart):
 def is_empty(cart):
     return len(cart) == 0
 
+
 def apply_coupon_code(total, code):
     rates = {"OFF10": 0.10, "OFF20": 0.20}
     return round(total * (1 - rates.get(code, 0)), 2)
+
+ 
