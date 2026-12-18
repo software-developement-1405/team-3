@@ -29,6 +29,11 @@ def test_clear_cart():
     c = clear_cart({"pen": 1})
     assert c == {} and is_empty(c)
     
+def test_apply_coupon_code():
+    assert apply_coupon_code(200, "OFF10") == 180.0
+    assert apply_coupon_code(200, "OFF20") == 160.0
+    assert apply_coupon_code(200, "XYZ") == 200
+    
 if __name__ == "__main__":
     # every test_* function in this file runs here
     for name, fn in list(globals().items()):
