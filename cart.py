@@ -43,3 +43,8 @@ def clear_cart(cart):
 
 def is_empty(cart):
     return len(cart) == 0
+
+def most_expensive_item(cart, prices):
+    if not cart:
+        return None
+    return max(cart, key=lambda name: prices[name])
