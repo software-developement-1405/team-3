@@ -44,7 +44,16 @@ def clear_cart(cart):
 def is_empty(cart):
     return len(cart) == 0
 
+<<<<<<< HEAD
 def most_expensive_item(cart, prices):
     if not cart:
         return None
     return max(cart, key=lambda name: prices[name])
+=======
+
+def apply_coupon_code(total, code):
+    rates = {"OFF10": 0.10, "OFF20": 0.20}
+    return round(total * (1 - rates.get(code, 0)), 2)
+
+ 
+>>>>>>> origin/main
