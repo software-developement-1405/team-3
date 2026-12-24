@@ -3,6 +3,7 @@
 
 def add_item(cart, name, qty=1):
     cart[name] = cart.get(name, 0) + qty
+    """"" Return true """
     return cart
 
 
@@ -42,6 +43,7 @@ def clear_cart(cart):
     return cart
 
 def is_empty(cart):
+    """Return True if the cart has no items."""
     return len(cart) == 0
 
 def most_expensive_item(cart, prices):
