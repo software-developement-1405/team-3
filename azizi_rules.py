@@ -13,4 +13,4 @@ def total_price(cart, prices):
     return sum(prices[item] * qty for item, qty in cart.items())
 
 def late_fee(days):
-    return days
+    return min(days, 10)
