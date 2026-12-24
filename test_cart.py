@@ -52,9 +52,9 @@ def test_apply_coupon_code():
     
 
 
-def test_is_empty():
-    assert is_empty({}) is True
-    assert is_empty({"pen": 1}) is False
+def test_is_empty():   #empty
+    assert is_empty({}) is True   #222
+    assert is_empty({"pen": 1}) is False  #111
 
 
 if __name__ == "__main__":
