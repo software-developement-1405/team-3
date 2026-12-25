@@ -2,8 +2,8 @@
 
 
 def add_item(cart, name, qty=1):
+    """Add a product and its quantity to the shopping cart."""
     cart[name] = cart.get(name, 0) + qty
-    """"" Return true """
     return cart
 
 
