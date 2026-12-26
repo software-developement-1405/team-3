@@ -29,3 +29,16 @@ def test_total_price_three_pencils():
     prices = {"pencil": 2.0}
     result = total_price(cart, prices)    # Act
     assert result == 6.0                  # Assert
+
+
+def test_checkout_flow():
+    total = total_price({"book": 5}, {"book": 15.0})  # 75.0
+    total = final_price(total, 20)                    # 60.0
+    assert total == 60.0
+    assert shipping_cost(total) == 0
+
+def test_checkout_flow_under_50():
+    total = total_price({"book": 5}, {"book": 12.0})  # 60.0
+    total = final_price(total, 20)                    # 48.0
+    assert total == 48.0
+    assert shipping_cost(total) == 4.99
